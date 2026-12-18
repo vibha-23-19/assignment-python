@@ -1,0 +1,19 @@
+#TASK 2.
+#<p>Add a volunteer code check at the start of 'fest_gate.py': give 3 attempts to enter the secret code 'FEST26' 
+#using a while loop with an `attempts` counter, and print 'Gate unlocked' or 'Locked after 3 wrong attempts'. 
+#Hint: Keep a flag `unlocked = False` and stop the loop when it becomes True or attempts reach 3. Constraint: Do not use break.</p>
+
+attempts = 0
+unlocked = False
+
+while attempts < 3 and not unlocked:
+    code = (input("Enter a secret code :"))
+    if code == "FEST26":
+        unlocked = True
+    else:
+        attempts = attempts + 1
+
+if unlocked:
+    print("Gate unlocked")
+else:
+    print("Locked after 3 wrong attempts")
