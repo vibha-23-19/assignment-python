@@ -5,7 +5,7 @@
 
 fee = 1200
 rate = 4.3
-gym_name ="H R Fitness"
+gym_name ="V D Fitness"
 open = True
 workouts = ["Cardio","Yoga","Weights"]
 trainer = {"name":"Dharam","age":29}
