@@ -4,5 +4,12 @@
 # line and lined up with `\t`, using a for loop on `stock.items()`.</p>
 
 stock ={
-    ""
+    "Hammer": 24,
+    "Nails" : 79,
+    "Screws": 65,
+    "Drill" : 10,
+    "Wrench": 32,
+    "Hooks":  12
 }
+for item , unit in stock.items():
+    print(f"{item}\t{unit}")

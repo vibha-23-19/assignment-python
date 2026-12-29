@@ -5,3 +5,21 @@
 #assign to a tuple index directly.</p>
 
 team_players= ("Rohit","Virat","Dhoni","Gill","Rahul","Bumrah","Siraj","Jadeja","Ashwin","Shami","Hardik")
+
+team_reserve=("Vaibhav","Kunal","Arshdeep")
+
+team_run =(45,12,78,33,56,0,9,101,24,7,15)
+
+total=0
+
+players_list=list(team_players)
+print(players_list)
+players_list[6]=team_reserve[0]
+print(players_list)
+team_players=tuple(players_list)
+print(team_players)
+
+for i in range(len(team_players)):
+    print(f"{team_players[i]} - {team_run[i]}")
+    total += team_run[i]
+print("Total Runs : ",total)
