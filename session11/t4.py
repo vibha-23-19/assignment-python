@@ -68,9 +68,37 @@ while choice != "exit":
                 print(f"{item}\t{units}")
 
         print("Total units :", sum(stock.values()))
-        print("All items :", ", ".join(stock.keys()))
+        print("All items : ",(stock.keys()))
 
     elif choice != "exit":
         print("Invalid choice")
 
 print("Thank You !")
+
+#output
+
+#Type Sale, Restock, Report or Exit : sale
+#Item : Drill
+#Quantity : 5
+#Bill : Drill X 5 @ Rs.1500 = Rs.7500
+
+#Type Sale, Restock, Report or Exit : sale
+#Item : Drill
+#Quantity : 500
+#Not enough stock
+
+#Type Sale, Restock, Report or Exit : restock
+#Item : Door Hinge
+#Units : 40
+#Price per unit : 35
+#Updated units of Door Hinge : 40
+
+#Type Sale, Restock, Report or Exit : report
+
+#Items with fewer than 10 units:
+#Drill   5
+#Total units : 257
+#All items :  dict_keys(['Hammer', 'Nails', 'Screws', 'Drill', 'Wrench', 'Hooks', 'Door Hinge'])
+
+#Type Sale, Restock, Report or Exit : exit
+#Thank You !
